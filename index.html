@@ -1,0 +1,344 @@
+> Abdlla:
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>مركز المحترفين لتعليم قيادة السيارات</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Tahoma', sans-serif;
+      background-color: #2f3e46; /* رمادي داكن */
+      color: #d9f0f7; /* نص فاتح */
+      line-height: 1.6;
+    }
+    header {
+      background-color: #2a9d8f; /* مخضر */
+      color: white;
+      text-align: center;
+      padding: 20px;
+      position: relative;
+    }
+    .logo {
+      position: absolute;
+      left: 20px;
+      top: 15px;
+      height: 50px;
+    }
+    header h1 {
+      margin: 0;
+      font-weight: bold;
+      font-size: 26px;
+    }
+    header p {
+      margin: 5px 0 0 0;
+      font-size: 16px;
+      opacity: 0.85;
+    }
+    .hero {
+      background: url('https://i.ibb.co/tpHJcWt/hero.jpg') center/cover no-repeat;
+      height: 300px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #e0fbfc; /* أزرق فاتح */
+      font-size: 32px;
+      font-weight: bold;
+      text-shadow: 2px 2px 5px rgba(0,0,0,0.8);
+      margin-bottom: 20px;
+    }
+    section {
+      padding: 20px;
+      max-width: 900px;
+      margin: auto;
+      background-color: #354f52; /* أزرق مخضر داكن */
+      border-radius: 12px;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+      margin-bottom: 30px;
+    }
+    h2 {
+      color: #90e0ef; /* أزرق فاتح */
+      margin-bottom: 15px;
+      border-bottom: 2px solid #2a9d8f;
+      padding-bottom: 8px;
+    }
+    .offers {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 18px;
+    }
+    .offer {
+      background-color: #52b69a; /* مخضر فاتح */
+      border-radius: 10px;
+      padding: 20px;
+      text-align: center;
+      box-shadow: 0 3px 8px rgba(0,0,0,0.2);
+      color: #073b4c; /* أزرق غامق للنص */
+      font-weight: 700;
+      font-size: 18px;
+      transition: background-color 0.3s ease;
+    }
+    .offer:hover {
+      background-color: #40916c;
+      color: #d9f0f7;
+    }
+    .offer a {
+      display: inline-block;
+      margin-top: 15px;
+      background-color: #264653; /* أزرق غامق */
+      color: #d9f0f7;
+      padding: 10px 18px;
+      text-decoration: none;
+      border-radius: 6px;
+      font-weight: 600;
+      transition: background-color 0.3s ease;
+    }
+    .offer a:hover {
+      background-color: #1b2e3a;
+    }
+    .features {
+      list-style: none;
+      padding: 0;
+      color: #d9f0f7;
+      font-weight: 600;
+    }
+    .features li {
+      background: url('https://i.ibb.co/jhHQ9gW/check.png') no-repeat right center;
+      background-size: 20px;
+      padding-right: 30px;
+      margin-bottom: 12px;
+    }
+    form {
+      background: #40916c; /* أخضر فاتح */
+      padding: 20px;
+      border-radius: 12px;
+      max-width: 600px;
+      margin: 0 auto;
+      color: #073b4c; /* أزرق غامق */
+      box-shadow: 0 3px 12px rgba(0,0,0,0.25);
+    }
+    label {
+      display: block;
+      margin-bottom: 8px;
+      font-weight: 700;
+    }
+    input[type="text"],
+    input[type="tel"],
+    textarea {
+      width: 100%;
+      padding: 10px;
+      margin-bottom: 18px;
+      border: none;
+      border-radius: 8px;
+      font-size: 16px;
+      box-sizing: border-box;
+      resize: vertical;
+      outline: none;
+    }
+    input[type="text"]:focus,
+    input[type="tel"]:focus,
+    textarea:focus {
+      background-color: #d9f0f7;
+    }
+    button {
+      background-color: #2a9d8f;
+      color: white;
+      border: none;
+      padding: 14px 30px;
+      font-size: 18px;
+      border-radius: 8px;
+      cursor: pointer;
+      font-weight: 700;
+      transition: background-color 0.3s ease;
+      width: 100%;
+    }
+    button:hover {
+      background-color: #1f7867;
+
+> Abdlla:
+}
+    .map-container {
+      max-width: 900px;
+      margin: 0 auto 40px;
+      border-radius: 12px;
+      overflow: hidden;
+      box-shadow: 0 4px 12px rgba(0,0,0,0.3);
+    }
+    footer {
+      background-color: #264653;
+      color: #d9f0f7;
+      text-align: center;
+      padding: 18px 15px;
+      font-weight: 600;
+      font-size: 16px;
+    }
+    footer a {
+      color: #90e0ef;
+      text-decoration: none;
+    }
+    .whatsapp-float {
+      position: fixed;
+      bottom: 20px;
+      left: 20px;
+      background-color: #25d366;
+      color: white;
+      border-radius: 50%;
+      width: 60px;
+      height: 60px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      font-size: 30px;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.3);
+      z-index: 100;
+      text-decoration: none;
+      transition: background-color 0.3s ease;
+    }
+    .whatsapp-float:hover {
+      background-color: #1ebe57;
+    }
+    /* تجاوب الصفحة */
+    @media (max-width: 600px) {
+      .hero {
+        font-size: 24px;
+        height: 200px;
+      }
+      .offers {
+        grid-template-columns: 1fr;
+      }
+      .logo {
+        height: 40px;
+        left: 10px;
+        top: 10px;
+      }
+      form {
+        max-width: 100%;
+        padding: 15px;
+      }
+    }
+    /* مكان عرض عنوان الزبون */
+    #customerAddress {
+      text-align: center;
+      margin: 15px 0 30px 0;
+      font-size: 20px;
+      color: #90e0ef;
+      font-weight: 700;
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <!-- إذا عندك شعار، حط رابطه هنا -->
+    <!-- <img src="رابط_شعارك.png" alt="شعار المركز" class="logo" /> -->
+    <h1>خليك محترف مع مركز المحترفين</h1>
+    <p>العراق - البصرة - المعقل</p>
+  </header>
+
+  <div class="hero">
+    🚗 مركز المحترفين لتعليم قيادة السيارات 🚗
+  </div>
+
+  <!-- هنا نعرض عنوان الزبون بعد الإرسال -->
+  <div id="customerAddress"></div>
+
+  <section>
+    <h2>عروضنا</h2>
+    <div class="offers">
+      <div class="offer">
+        10 أيام - 200 ألف
+        <a href="https://wa.me/9647724111130?text=أرغب%20بالاشتراك%20في%20عرض%2010%20أيام%20بسعر%20200%20ألف" target="_blank" rel="noopener">احجز الآن</a>
+      </div>
+      <div class="offer">
+        15 يوم - 300 ألف
+        <a href="https://wa.me/9647724111130?text=أرغب%20بالاشتراك%20في%20عرض%2015%20يوم%20بسعر%20300%20ألف" target="_blank" rel="noopener">احجز الآن</a>
+      </div>
+      <div class="offer">
+        مدة مفتوحة - 400 ألف
+        <a href="https://wa.me/9647724111130?text=أرغب%20بالاشتراك%20في%20العرض%20المفتوح%20بسعر%20400%20ألف" target="_blank" rel="noopener">احجز الآن</a>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>مميزاتنا</h2>
+    <ul class="features">
+      <li>مدربون ذو خبرة عالية</li>
+      <li>سيارات مجهزة بالكامل للتدريب</li>
+      <li>العروض شاملة التوصيل داخل مركز البصرة</li>
+      <li>جلسات نظرية وعملية متكاملة لتعليم القيادة</li>
+    </ul>
+  </section>
+
+  <section>
+    <h2>تواصل معنا</h2>
+    <form id="contactForm">
+      <label for="name">الاسم:</label>
+      <input type="text" id="name" name="name" required />
+
+      <label for="phone">رقم الهاتف:</label>
+      <input type="tel" id="phone" name="phone" required pattern="[0-9+ ]{7,}" placeholder="مثال: 077xxxxxxxx" />
+
+      <label for="address">عنوانك:</label>
+      <input type="text" id="address" name="address" placeholder="مثلاً: البصرة - المعقل" required />
+
+      <label for="message">رسالتك:</label>
+      <textarea id="message" name="message" rows="4" required></textarea>
+
+      <button type="submit">إرسال عبر واتساب</button>
+    </form>
+  </section>
+
+  <section class="map-container">
+    <h2>موقعنا</h2>
+    <iframe
+      src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3751.716508242212!2d47.98392111528773!3d30.48129168177282!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3fcf87c6e332c495%3A0x17769d9c6318a1fa!2z2KfZhNmF2YrYsdio2YrYqSDYp9mE2KfYrNmK2YbYqg!5e0!3m2!1sar!2siq!4v1691822912345!5m2!1sar!2siq"
+      width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade">
+    </iframe>
+  </section>
+
+> Abdlla:
+<footer>
+    <p>📍 العراق - البصرة - المعقل</p>
+    <p>📞 07724111130</p>
+    <p><a href="https://www.instagram.com/al.muhtarifin" target="_blank" rel="noopener">انستقرام</a></p>
+  </footer>
+
+  <a href="https://wa.me/9647724111130" target="_blank" rel="noopener" class="whatsapp-float" aria-label="واتساب">
+    🟢
+  </a>
+
+  <script>
+    const form = document.getElementById('contactForm');
+    const customerAddressDiv = document.getElementById('customerAddress');
+
+    form.addEventListener('submit', function (e) {
+      e.preventDefault();
+
+      const name = encodeURIComponent(form.name.value.trim());
+      const phone = encodeURIComponent(form.phone.value.trim());
+      const address = form.address.value.trim();
+      const message = encodeURIComponent(form.message.value.trim());
+
+      if (!name ⠟⠞⠞⠞⠞⠺⠵⠵ !address || !message) {
+        alert('يرجى تعبئة جميع الحقول.');
+        return;
+      }
+
+      // عرض العنوان في الصفحة
+      customerAddressDiv.textContent = عنوانك: ${address};
+
+      // تجهيز نص رسالة واتساب
+      const text = مرحبا، اسمي ${name}.\nرقم الهاتف: ${phone}\nالعنوان: ${address}\nرسالة: ${message};
+      const whatsappUrl = https://wa.me/9647724111130?text=${encodeURIComponent(text)};
+
+      window.open(whatsappUrl, '_blank');
+
+      // إعادة تعيين النموذج بعد الإرسال
+      form.reset();
+    });
+  </script>
+
+</body>
+</html>
